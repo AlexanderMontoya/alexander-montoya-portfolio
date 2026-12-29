@@ -3,7 +3,12 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
-    "types": []
+    "types": [],
+    "paths": {
+      "@montis/*":["./src/app/montis/*"],
+      "@shared/*":["./src/app/shared/*"],
+      "@core/*":["./src/app/core/*"],
+    }
   },
   "include": [
     "src/**/*.ts"

@@ -1,0 +1,30 @@
+// Cada prenda recibe un solo color base (--shirt-top, --pants, --sneakers) desde
+// MontisService; aquí se calculan los demás tonos que usan los SVG.
+@mixin garment-tones($garment) {
+  $base: var(--#{$garment});
+  $shadow: var(--#{$garment}-shadow);
+
+  --#{$garment}-shadow: color-mix(in srgb, #{$base} 70%, var(--shadow-tint));
+  --#{$garment}-mid: color-mix(in srgb, #{$base} 85%, var(--shadow-tint));
+
+  // Trazos de unión: promedio entre la prenda y el color que tiene al lado.
+  --#{$garment}-edge: color-mix(in srgb, #{$base}, var(--outline));
+  --#{$garment}-shadow-edge: color-mix(in srgb, #{$shadow}, var(--outline));
+  --#{$garment}-detail: color-mix(in srgb, #{$base}, var(--detail));
+  --#{$garment}-shadow-detail: color-mix(in srgb, #{$shadow}, var(--detail));
+  --#{$garment}-accent: color-mix(in srgb, #{$base}, var(--accent));
+  --#{$garment}-shadow-accent: color-mix(in srgb, #{$shadow}, var(--accent));
+}
+
+:host {
+  display: block;
+
+  --shadow-tint: rgb(0 0 18);
+  --outline: #070a20;
+  --detail: #7c868f;
+  --accent: #82c0d8;
+
+  @include garment-tones('shirt-top');
+  @include garment-tones('pants');
+  @include garment-tones('sneakers');
+}

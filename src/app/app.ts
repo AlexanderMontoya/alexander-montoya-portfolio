@@ -1,8 +1,8 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { MontisTemplate } from './montis/montis-template';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [MontisTemplate],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',
