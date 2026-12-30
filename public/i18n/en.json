@@ -1,0 +1,25 @@
+{
+  "NAV": {
+    "HOME": "Home",
+    "ABOUT": "About me",
+    "SKILLS": "Skills",
+    "PROJECTS": "Projects",
+    "TOGGLE_MENU": "Toggle menu"
+  },
+  "DOWNLOAD_CV": "Download CV",
+  "FOOTER": {
+    "LOGO_ALT": "Alexander Montoya, go to home",
+    "DESCRIPTION": "Full-stack software engineer specialized in modular architectures, high-performance reactive systems and interface design built to production-grade standards.",
+    "NAV_TITLE": "Navigation",
+    "SKILLS": "Technical skills",
+    "PROJECTS": "Projects",
+    "CONTACT_TITLE": "Contact me!",
+    "CONTACT_TEXT": "Connect through public repositories, professional networks or a direct email link.",
+    "COPYRIGHT": "© 2026 Alexander Montoya. All rights reserved."
+  },
+  "SOCIAL": {
+    "github": "GitHub profile",
+    "linkedin": "LinkedIn profile",
+    "email": "Send an email"
+  }
+}

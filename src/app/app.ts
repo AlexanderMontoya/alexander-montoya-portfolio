@@ -1,12 +1,14 @@
 import { Component, signal } from '@angular/core';
-import { MontisTemplate } from './montis/montis-template';
+import { SharedNavbar } from '@shared/components/shared-navbar/shared-navbar';
+import { RouterOutlet } from '@angular/router';
+import { SharedFooter } from '@shared/components/shared-footer/shared-footer';
 
 @Component({
-  imports: [MontisTemplate],
+  imports: [SharedNavbar, RouterOutlet, SharedFooter],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('alexander-montoya-portfolio');
+  
 }

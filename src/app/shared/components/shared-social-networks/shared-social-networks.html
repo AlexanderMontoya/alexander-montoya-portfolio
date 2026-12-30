@@ -1,0 +1,11 @@
+<div class="links_socials">
+    @for (social of socialLinks; track social.icon) {
+        <a class="links_socials__link center" 
+            [href]="social.link" 
+            target="_blank"
+            [attr.aria-label]="'SOCIAL.' + social.icon | translate"
+        >
+            <span class="icon" [class]="'icon-'+social.icon"></span>
+        </a>
+    }
+</div>

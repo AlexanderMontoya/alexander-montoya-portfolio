@@ -1,0 +1,81 @@
+<header class="navbar">
+  <nav class="navbar__container">
+    <div class="brand">
+      <button
+        #hamburger
+        class="navbar__hamburger"
+        [class.navbar__hamburger--open]="menuOpen"
+        (click)="toggleMenu()"
+        [attr.aria-label]="'NAV.TOGGLE_MENU' | translate"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+  
+      <!-- Brand -->
+      <a class="navbar__brand" routerLink="/">
+          <img src="./images/logo.svg" alt="" width="45">
+          <span class="name">ALEXANDER MONTOYA</span>
+      </a>
+    </div>
+
+    <ul class="navbar__links">
+
+      @for (link of navLinks; track $index) {
+        <li>
+          <a
+            class="navbar__link"
+            [routerLink]="link.path"
+            routerLinkActive="navbar__link--active"
+            [routerLinkActiveOptions]="link.path === '/' ? { exact: true } : { exact: false }"
+            (click)="menuOpen = false"
+          >
+            {{ link.label | translate }}
+            <span class="navbar__link-underline"></span>
+          </a>
+        </li>
+      }
+    </ul>
+
+    <div class="navbar__user">
+        <shared-download-cv class="cv"/>
+
+        <div class="button-user" #userMenu>
+            <button class="btn center">
+                <span class="icon icon-user"></span>
+            </button>
+
+            @if (userMenuOpen) {
+                <div class="menu">
+                    <div class="user-details">
+                        
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+    
+    <!-- MOBILE ACTIONS -->
+    <div #mobileMenu class="navbar__mobile" [class.navbar__mobile--open]="menuOpen">
+
+      <ul class="navbar__links">
+        @for (link of navLinks; track $index) {
+          <li>
+            <a
+              class="navbar__link"
+              [routerLink]="link.path"
+              routerLinkActive="navbar__link--active"
+              [routerLinkActiveOptions]="link.path === '/' ? { exact: true } : { exact: false }"
+              (click)="menuOpen = false"
+            >
+              {{ link.label | translate }}
+              <span class="navbar__link-underline"></span>
+            </a>
+          </li>
+        }
+        <shared-download-cv/>
+      </ul>
+    </div>
+  </nav>
+</header>

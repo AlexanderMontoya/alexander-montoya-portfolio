@@ -1,0 +1,74 @@
+.footer{
+  width: 100%;
+  padding: 20px 40px;
+  padding-top: 72px;
+  padding-bottom: 32px;
+  background-color: var(--color-surface-container-lowest);
+
+  &__container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: var(--color-on-surface-variant);
+    margin-bottom: 48px;
+
+    @media only screen and (max-width: 1024px) {
+      display: grid;
+    }
+  }
+
+  &__brand{
+    max-width: 345px;
+    font-size: 15px;
+    .footer__description{
+      margin-top: 16px;
+    }
+    @media only screen and (max-width: 1024px) {
+      max-width: none;
+    }
+  }
+
+  &__nav{
+    display: grid;
+    gap: 12px;
+
+    .footer__links{
+      li{
+        list-style: none;
+
+        .footer__link{
+          color: var(--color-on-surface-variant);
+          font-size: 13px;
+        }
+      }
+    }
+  }
+
+  &__contact{
+    max-width: 345px;
+    display: grid;
+    gap: 12px;
+
+    .footer__text{
+      font-size: 13px;
+    }
+
+    @media only screen and (max-width: 1024px) {
+      max-width: none;
+    }
+  }
+
+  .footer__title{
+    font-family: var(--font-headline);
+    color: var(--color-on-surface);
+    letter-spacing: 0.65px;
+    font-size: 13px;
+  }
+
+  .footer__copyright{
+    font-family: var(--font-label);
+    font-size: 13px;
+    color: var(--color-on-surface-variant);
+  }
+}

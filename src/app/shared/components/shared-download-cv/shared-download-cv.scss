@@ -1,0 +1,20 @@
+.btn_cv{
+  width: 100%;
+  border-radius: 4px;
+  font-size: 13px;
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  transition: background-color .5s, color .5s;
+  .icon{
+    max-width: 18px;
+    max-height: 18px;
+  }
+  &:hover{
+    background-color: #adc6ff;
+  }
+}
