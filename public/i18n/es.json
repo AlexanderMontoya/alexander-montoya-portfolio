@@ -21,5 +21,19 @@
     "github": "Perfil de GitHub",
     "linkedin": "Perfil de LinkedIn",
     "email": "Enviar un correo"
+  },
+  "HOME": {
+    "HERO": {
+      "GREETING": "Hola, soy",
+      "ROLE": "Desarrollador de Software",
+      "DESCRIPTION": "Especializado en el desarrollo de aplicaciones web modernas y escalables con tecnologías frontend y backend de alto rendimiento. Enfoque riguroso en microservicios, reactividad y experiencia de usuario fluida.",
+      "VIEW_PROJECTS": "Ver proyectos"
+    },
+    "STATS": {
+      "EXPERIENCE": "Años Exp.",
+      "EXPERIENCE_DETAIL": "Empresas & SaaS",
+      "PROJECTS": "Proyectos",
+      "PROJECTS_DETAIL": "Completados al 100%"
+    }
   }
 }

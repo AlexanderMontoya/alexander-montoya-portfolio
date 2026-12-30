@@ -21,5 +21,19 @@
     "github": "GitHub profile",
     "linkedin": "LinkedIn profile",
     "email": "Send an email"
+  },
+  "HOME": {
+    "HERO": {
+      "GREETING": "Hi, I'm",
+      "ROLE": "Software Developer",
+      "DESCRIPTION": "Specialized in building modern, scalable web applications with high-performance frontend and backend technologies. Rigorous focus on microservices, reactivity and a smooth user experience.",
+      "VIEW_PROJECTS": "View projects"
+    },
+    "STATS": {
+      "EXPERIENCE": "Years Exp.",
+      "EXPERIENCE_DETAIL": "Companies & SaaS",
+      "PROJECTS": "Projects",
+      "PROJECTS_DETAIL": "100% completed"
+    }
   }
 }

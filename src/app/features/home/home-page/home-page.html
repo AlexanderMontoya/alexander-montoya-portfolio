@@ -1,0 +1,39 @@
+<section class="home-page">
+    <div class="home-page__hero center">
+        <div class="hero_container">
+            <div class="hero_left_column">
+                <h1 class="hero_title">
+                    {{ 'HOME.HERO.GREETING' | translate }}
+                    <span class="hero_title__name">Alexander Montoya</span>
+                    <span class="hero_title__role"> {{ 'HOME.HERO.ROLE' | translate }}</span>
+                </h1>
+
+                <p class="hero_description">
+                    {{ 'HOME.HERO.DESCRIPTION' | translate }}
+                </p>
+
+                <div class="hero_actions">
+                    <a class="btn hero_actions__projects center" routerLink="/projects">
+                        {{ 'HOME.HERO.VIEW_PROJECTS' | translate }}
+                        <span class="icon icon-arrow-right" aria-hidden="true"></span>
+                    </a>
+                    <shared-download-cv class="hero_actions__cv"/>
+                    <shared-social-networks/>
+                </div>
+
+                <ul class="hero_stats">
+                    @for (stat of stats; track stat.label) {
+                        <li class="hero_stats__card">
+                            <p class="hero_stats__value">{{ stat.value }}</p>
+                            <p class="hero_stats__label">{{ stat.label | translate }}</p>
+                            <p class="hero_stats__detail">{{ stat.detail | translate }}</p>
+                        </li>
+                    }
+                </ul>
+            </div>
+            <div class="hero_right_column">
+                <montis-template size="var(--montis-size)" class="montis"/>
+            </div>
+        </div>
+    </div>
+</section>

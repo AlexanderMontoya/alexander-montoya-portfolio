@@ -36,6 +36,10 @@ a{
     color: var(--color-on-surface-variant);
 }
 
+ul li{
+    list-style: none;
+}
+
 .btn{
     border: 0;
     outline: 0;
