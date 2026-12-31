@@ -1,0 +1,28 @@
+<section class="projects">
+    <div class="projectsContent">
+        <div class="projectsContent__header">
+            <h2 class="projectsContent__title">{{ 'HOME.HOME_PROJECTS.TITLE' | translate }}</h2>
+
+            <a class="projectsContent__link center" routerLink="/projects">
+                {{ 'HOME.HOME_PROJECTS.VIEW_ALL' | translate }}
+                <span class="icon icon-arrow-right" aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div class="list_projects">
+            @for (item of listProjects(); track item.idProject) {
+                <a class="project" [routerLink]="'/projects/'+item.idProject">
+                    <div class="project__photo">
+                        <img [ngSrc]="item.mainPhoto" [alt]="item.titleProject" fill>
+                        <span class="project__type">{{ 'PROJECTS.TYPES.'+item.type | translate }}</span>
+                    </div>
+                    <div class="project__info">
+                        <p class="project__technologies">{{ item.technologies.join(' • ') }}</p>
+                        <h3 class="project__title">{{ item.titleProject | translate }}</h3>
+                        <p class="project__description">{{ item.descriptionProject | translate }}</p>
+                    </div>
+                </a>
+            }
+        </div>
+    </div>
+</section>

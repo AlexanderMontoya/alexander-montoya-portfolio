@@ -5,10 +5,11 @@ import { SharedDownloadCv } from '@shared/components/shared-download-cv/shared-d
 import { SharedSocialNetworks } from '@shared/components/shared-social-networks/shared-social-networks';
 import { MontisTemplate } from '@montis/montis-template';
 import { KeyTechnologies } from '../components/key-technologies/key-technologies';
+import { FeaturedProjects } from '../components/featured-projects/featured-projects';
 
 @Component({
   selector: 'app-home-page',
-  imports: [RouterLink, TranslatePipe, SharedDownloadCv, SharedSocialNetworks, MontisTemplate, KeyTechnologies],
+  imports: [RouterLink, TranslatePipe, SharedDownloadCv, SharedSocialNetworks, MontisTemplate, KeyTechnologies, FeaturedProjects],
   templateUrl: './home-page.html',
   styleUrl: './home-page.scss',
 })

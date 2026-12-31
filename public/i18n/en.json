@@ -38,6 +38,10 @@
     "HOME_TECHNOLOGIES": {
       "TITLE": "Key Technologies",
       "DESCRIPTION": "A set of tools mastered and applied end to end in real-world, enterprise-scale projects."
+    },
+    "HOME_PROJECTS": {
+      "TITLE": "Featured Projects",
+      "VIEW_ALL": "View all projects"
     }
   },
   "TECNOLOGIES": {
@@ -46,6 +50,23 @@
       "back-end": "Back - End",
       "bd": "Database",
       "tool": "Tools & Platforms"
+    }
+  },
+  "PROJECTS": {
+    "TYPES": {
+      "full-stack": "Full Stack",
+      "api": "API",
+      "front-end": "Front - End"
+    },
+    "LIST": {
+      "legion-cubo": {
+        "TITLE": "Legion Cubo",
+        "DESCRIPTION": "Legion Cubo is the digital ecosystem where speedcubers from around the world can compete, learn, train and connect from a single centralized platform."
+      },
+      "sistema-de-punto-de-venta": {
+        "TITLE": "Point of Sale System",
+        "DESCRIPTION": "A basic point of sale system for better management of products and sales."
+      }
     }
   }
 }

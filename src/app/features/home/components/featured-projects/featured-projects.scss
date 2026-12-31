@@ -1,0 +1,99 @@
+.projects{
+  width: 100%;
+  background-color: var(--color-background);
+  padding: 72px 40px;
+
+  .projectsContent{
+    width: min(1200px, 92%);
+    margin: auto;
+
+    &__header{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px 20px;
+      margin-bottom: 48px;
+    }
+
+    &__title{
+      font-family: var(--font-headline);
+      font-size: 24px;
+      color: var(--color-on-surface);
+    }
+
+    &__link{
+      gap: 8px;
+      font-family: var(--font-headline);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--color-primary);
+    }
+
+    .list_projects{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+      gap: 20px;
+    }
+  }
+}
+
+.project{
+  overflow: hidden;
+  background-color: var(--color-surface-container-low);
+  border-radius: 8px;
+  transition: background-color .5s;
+
+  &:hover{
+    background-color: var(--color-surface-container-high);
+    .project__photo img{
+      transform: scale(1.1);
+    }
+  }
+
+  &__photo{
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+
+    img{
+      object-fit: cover;
+      transition: transform .5s;
+    }
+  }
+
+  &__type{
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    background-color: var(--color-surface-container-lowest);
+    font-family: var(--font-label);
+    font-size: 11px;
+    color: var(--color-primary);
+  }
+
+  &__info{
+    display: grid;
+    gap: 8px;
+    padding: 20px;
+  }
+
+  &__technologies{
+    font-family: var(--font-label);
+    font-size: 11px;
+    color: var(--color-secondary);
+  }
+
+  &__title{
+    font-family: var(--font-headline);
+    font-size: 20px;
+    color: var(--color-on-surface);
+  }
+
+  &__description{
+    font-size: 13px;
+    color: var(--color-on-surface-variant);
+  }
+}
