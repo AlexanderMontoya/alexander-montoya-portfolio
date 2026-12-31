@@ -34,6 +34,18 @@
       "EXPERIENCE_DETAIL": "Companies & SaaS",
       "PROJECTS": "Projects",
       "PROJECTS_DETAIL": "100% completed"
+    },
+    "HOME_TECHNOLOGIES": {
+      "TITLE": "Key Technologies",
+      "DESCRIPTION": "A set of tools mastered and applied end to end in real-world, enterprise-scale projects."
+    }
+  },
+  "TECNOLOGIES": {
+    "TYPES": {
+      "front-end": "Front - End",
+      "back-end": "Back - End",
+      "bd": "Database",
+      "tool": "Tools & Platforms"
     }
   }
 }

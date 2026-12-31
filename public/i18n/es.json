@@ -34,6 +34,19 @@
       "EXPERIENCE_DETAIL": "Empresas & SaaS",
       "PROJECTS": "Proyectos",
       "PROJECTS_DETAIL": "Completados al 100%"
+    },
+    "HOME_TECHNOLOGIES":{
+      "TITLE": "Tecnologías Claves",
+      "DESCRIPTION": "Conjunto de herramientas dominadas y aplicadas de extremo a extremo en proyectos reales y de escala empresarial."
+    }
+  },
+
+  "TECNOLOGIES":{
+    "TYPES": {
+      "front-end": "Front - End",
+      "back-end": "Back - End",
+      "bd": "Base de Datos",
+      "tool": "Herramientas y Plataformas"
     }
   }
 }

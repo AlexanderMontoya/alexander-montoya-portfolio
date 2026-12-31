@@ -1,0 +1,25 @@
+<section class="technologies">
+    <div class="technologiesContent">
+        <div class="technologiesContent__header">
+            <h2 class="technologiesContent__title">{{ 'HOME.HOME_TECHNOLOGIES.TITLE' | translate }}</h2>
+
+            <p class="technologiesContent__description">
+                {{ 'HOME.HOME_TECHNOLOGIES.DESCRIPTION' | translate }}
+            </p>
+        </div>
+
+        <div class="list_tech">
+            @for (item of listKeyTechnologies(); track $index) {
+                <div class="tech center">
+                    <img [src]="item.logo" [alt]="item.name" width="50">
+                    <div class="tech__name">
+                        {{ item.name }}
+                    </div>
+                    <div class="tech__type">
+                        {{ 'TECNOLOGIES.TYPES.'+item.type | translate }}
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

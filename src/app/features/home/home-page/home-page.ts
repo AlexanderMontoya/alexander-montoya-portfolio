@@ -4,10 +4,11 @@ import { TranslatePipe } from '@ngx-translate/core';
 import { SharedDownloadCv } from '@shared/components/shared-download-cv/shared-download-cv';
 import { SharedSocialNetworks } from '@shared/components/shared-social-networks/shared-social-networks';
 import { MontisTemplate } from '@montis/montis-template';
+import { KeyTechnologies } from '../components/key-technologies/key-technologies';
 
 @Component({
   selector: 'app-home-page',
-  imports: [RouterLink, TranslatePipe, SharedDownloadCv, SharedSocialNetworks, MontisTemplate],
+  imports: [RouterLink, TranslatePipe, SharedDownloadCv, SharedSocialNetworks, MontisTemplate, KeyTechnologies],
   templateUrl: './home-page.html',
   styleUrl: './home-page.scss',
 })
